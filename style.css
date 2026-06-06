@@ -68,10 +68,6 @@ body {
     outline: none;
 }
 
-.input-box input:focus {
-    border-color: #1a73e8;
-    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
-}
 .forgot {
     color: #1a73e8;
     text-decoration: none;
