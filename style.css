@@ -19,7 +19,6 @@ body {
 .login-box {
     background: white;
     border-radius: 25px;
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
     display: flex;
     min-height: 380px;
     overflow: hidden;
@@ -102,7 +101,6 @@ body {
     border: none;
     font-size: 14px;
     font-weight: 500;
-    cursor: pointer;
     border-radius: 4px;
 }
 
@@ -116,7 +114,7 @@ body {
     border-radius: 20px;     
     font-size: 14px;
     font-weight: 500;
-    cursor: pointer;
+
 }
 
 
@@ -135,7 +133,7 @@ select {
     background: transparent;
     font-size: 13.5px;
     color: #5f6368;
-    cursor: pointer;
+    
 }
 .footer a {
     color: #5f6368;
